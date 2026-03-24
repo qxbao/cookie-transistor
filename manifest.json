@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie Transistor",
+  "version": "1.0",
+  "description": "Parse and apply cookies from JSON object.",
+  "permissions": [
+    "cookies",
+    "activeTab"
+  ],
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
